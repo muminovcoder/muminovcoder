@@ -44,9 +44,12 @@ I'm **Muminov** — a passionate full-stack developer focused on building clean,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muminovcoder&theme=tokyonight&hide_border=true" height="150" />
 </div>
 
-## 📌 Pinned Projects
+## 📌 Featured Projects
 
-Coming soon — stay tuned! 🚀
+| Project | Description |
+|---------|-------------|
+| [Portfolio Website](https://github.com/muminovcoder/portfolio-website) | Modern portfolio built with React & Next.js |
+| [Python Automation Tools](https://github.com/muminovcoder/python-automation-tools) | Collection of Python automation scripts |
 
 ---
 
